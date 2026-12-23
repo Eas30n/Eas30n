@@ -29,16 +29,11 @@
   />
 </p>
 
-<table>
-  <tr>
-    <td valign="middle">
-      <img
-        src="https://count.getloli.com/@Eas30n?name=Eas30n&theme=moebooru&padding=7&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto"
-        alt="Visitor Counter"
-      />
-    </td>
-    <td valign="middle">
-      <img src="./assets/boki-turn.gif" width="76" alt="Boki Turn" />
-    </td>
-  </tr>
-</table>
+<p>
+  <img
+    src="https://count.getloli.com/@Eas30n?name=Eas30n&theme=moebooru&padding=7&offset=0&align=top&scale=1.15&pixelated=1&darkmode=auto"
+    alt="Visitor Counter"
+  />
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/boki-turn.gif" width="115" alt="Boki Turn" />
+</p>
