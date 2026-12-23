@@ -1,11 +1,11 @@
-<img align="right" src="./assets/boki-guitar.gif" width="210" alt="Boki Guitar" />
-
 <a href="https://github.com/Eas30n">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1400&color=F472B6&vCenter=true&width=540&lines=Hi+%7E+I'm+Eas30n+%F0%9F%8E%B8;Coding+in+a+mango+box+(Java+%26+AI+Agent)"
     alt="Typing SVG"
   />
 </a>
+
+<img align="right" src="./assets/boki-guitar.gif" width="235" alt="Boki Guitar" />
 
 ```json
 {
