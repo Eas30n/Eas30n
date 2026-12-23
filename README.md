@@ -2,7 +2,7 @@
 
 <a href="https://github.com/Eas30n">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=F472B6&vCenter=true&width=440&lines=GET+%2Fapi%2Fv1%2Feas30n+-%3E+200+OK;Java+Backend+%26+AI+Engineering"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1400&color=F472B6&vCenter=true&width=540&lines=Hi+%7E+I'm+Eas30n+%F0%9F%8E%B8;Coding+in+a+mango+box+(Java+%26+AI+Agent)"
     alt="Typing SVG"
   />
 </a>
