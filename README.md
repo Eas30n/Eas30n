@@ -18,8 +18,7 @@
     "Boki-Meeting"
   ],
   "mission": "让高并发不崩，让大模型不胡说。",
-  "contact": "3402461812@qq.com"
-}
+  }
 ```
 
 <p>
